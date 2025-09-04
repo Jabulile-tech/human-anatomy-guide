@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Human Anatomy Guide</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+        color: #333;
+        line-height: 1.6;
+      }
+      .container {
+        margin: 40px auto;
+        padding: 30px;
+        max-width: 600px;
+        background: #fff;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+        border-radius: 12px;
+        border: 1px solid #e0e0e0;
+        transition: box-shadow 0.3s;
+      }
+      .container:hover {
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+      }
+      h1 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #b214aa;
+        margin-bottom: 10px;
+      }
+      h2 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #4b0082;
+        margin-top: 0;
+      }
+      p {
+        font-size: 1.1rem;
+        margin-bottom: 18px;
+      }
+      .highlight {
+        background: linear-gradient(90deg, #fbc2eb 0%, #a2fd2a 100%);
+        padding: 4px 8px;
+        border-radius: 6px;
+        font-weight: bold;
+      }
+      img {
+        width: 100%;
+        max-width: 320px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(46, 139, 87, 0.15);
+        margin-bottom: 18px;
+        border: 2px solid #e318c1;
+      }
+      .cta-btn {
+        padding: 12px 28px;
+        font-size: 1rem;
+        font-weight: 600;
+        color: #fff;
+        background: linear-gradient(90deg, #e41a94 0%, #4b0082 100%);
+        border: none;
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(75, 0, 130, 0.12);
+        cursor: pointer;
+        transition: background 0.3s, box-shadow 0.3s;
+      }
+      .cta-btn:hover {
+        background: linear-gradient(90deg, #7e6a8d 0%, #e51893 100%);
+        box-shadow: 0 4px 16px rgba(46, 139, 87, 0.18);
+      }
+      hr {
+        margin: 24px 0;
+        border: none;
+        border-top: 2px solid #e0e0e0;
+      }
+      a {
+        color: #8b2e7a;
+        text-decoration: underline;
+        font-weight: bold;
+        transition: color 0.2s;
+      }
+      a:hover {
+        color: #4b0082;
+      }
+      .footer {
+        margin-top: 30px;
+        font-size: 0.95rem;
+        color: #666;
+      }
+      .coder-signature {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 4px 12px;
+        font-size: 1.05rem;
+        font-weight: bold;
+        color: #7b7a7a;
+        border-radius: 8px;
+        text-align: center;
+        letter-spacing: 1px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Welcome to <span class="highlight">Human Anatomy Guide</span></h1>
+      <img
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/173/197/original/shutterstock_316957247-e1680005898168.jpg?1757005262"
+        alt="Human Anatomy"
+      />
+      <h2>Discover the Wonders of the Human Body</h2>
+      <p>
+        <strong>Are you curious about how your body works?</strong><br />
+        <em>Explore our interactive guide</em> to learn about organs, systems,
+        and the amazing structure of the human body.
+        <span class="highlight">Understand yourself better</span> with fun facts
+        and easy explanations!
+      </p>
+      <hr />
+      <div>
+        <span>Ready to start your journey?</span>
+        <button class="cta-btn" id="topicBtn">
+          Tell us your favorite body system!
+        </button>
+      </div>
+      <br />
+      <p>
+        Explore more resources on our
+        <a href="https://www.visiblebody.com/learn/atlas" target="_blank"
+          >partner site</a
+        >.
+      </p>
+      <div class="footer">
+        &copy; 2025 Human Anatomy Guide. All rights reserved.<br />
+        <em class="coder-signature">Coded by Jabulile Gamede</em>
+      </div>
+    </div>
+    <script>
+      let topicBtn = document.getElementById("topicBtn");
+      topicBtn.addEventListener("click", function () {
+        let topic = prompt("What's your favorite body system?");
+        if (topic) {
+          alert("Awesome! " + topic + " is a fascinating subject.");
+        } else {
+          alert("No worries! There are so many exciting topics to explore.");
+        }
+      });
+    </script>
+  </body>
+</html>
